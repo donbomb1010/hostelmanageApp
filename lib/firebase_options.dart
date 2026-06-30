@@ -40,49 +40,6 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCeTDxUu8vUJWbMcuLCYrG1kAcemW2Wpqs',
-    appId: '1:970642327028:web:00c271a5b3e8540891a5a1',
-    messagingSenderId: '970642327028',
-    projectId: 'hostel-44864',
-    authDomain: 'hostel-44864.firebaseapp.com',
-    storageBucket: 'hostel-44864.firebasestorage.app',
-    measurementId: 'G-RX8T5821NG',
-  );
-
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCtNXVlNXCLLKElGE4WNpB09Y0G_a58cPc',
-    appId: '1:970642327028:android:3061aff5119370aa91a5a1',
-    messagingSenderId: '970642327028',
-    projectId: 'hostel-44864',
-    storageBucket: 'hostel-44864.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCW7Acq0LBE4ZMCYCsvwEfkQeUU_pgV6W8',
-    appId: '1:970642327028:ios:e1b64292da4095f991a5a1',
-    messagingSenderId: '970642327028',
-    projectId: 'hostel-44864',
-    storageBucket: 'hostel-44864.firebasestorage.app',
-    iosBundleId: 'com.example.hostelmanage',
-  );
-
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCW7Acq0LBE4ZMCYCsvwEfkQeUU_pgV6W8',
-    appId: '1:970642327028:ios:e1b64292da4095f991a5a1',
-    messagingSenderId: '970642327028',
-    projectId: 'hostel-44864',
-    storageBucket: 'hostel-44864.firebasestorage.app',
-    iosBundleId: 'com.example.hostelmanage',
-  );
-
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCeTDxUu8vUJWbMcuLCYrG1kAcemW2Wpqs',
-    appId: '1:970642327028:web:7024861ef58b128791a5a1',
-    messagingSenderId: '970642327028',
-    projectId: 'hostel-44864',
-    authDomain: 'hostel-44864.firebaseapp.com',
-    storageBucket: 'hostel-44864.firebasestorage.app',
-    measurementId: 'G-3MYCJZSY7G',
+//add your firebase Api 
   );
 }
