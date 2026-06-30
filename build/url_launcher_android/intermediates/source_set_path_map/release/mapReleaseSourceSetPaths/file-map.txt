@@ -1,0 +1,29 @@
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-savedstate-1.2.1-0 C:\Users\SHYAM\.gradle\caches\8.12\transforms\0392635aceb9b6ade61e13fb2561f28e\transformed\jetified-savedstate-1.2.1\res
+io.flutter.plugins.urllauncher.url_launcher_android-lifecycle-viewmodel-2.7.0-1 C:\Users\SHYAM\.gradle\caches\8.12\transforms\1494dc974c4b15a0998fd3f6ea47e940\transformed\lifecycle-viewmodel-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-lifecycle-livedata-core-2.7.0-2 C:\Users\SHYAM\.gradle\caches\8.12\transforms\205ee9e1138ce23e1f08696cb59f4304\transformed\lifecycle-livedata-core-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-core-1.17.0-3 C:\Users\SHYAM\.gradle\caches\8.12\transforms\220ba3b6a9939da755aa8f5770d62af2\transformed\core-1.17.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-core-runtime-2.2.0-4 C:\Users\SHYAM\.gradle\caches\8.12\transforms\283b5f10273d8aee40ba5dac285b9e02\transformed\core-runtime-2.2.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-window-java-1.2.0-5 C:\Users\SHYAM\.gradle\caches\8.12\transforms\4d5aac16fba21962ea66776b1d97dac1\transformed\jetified-window-java-1.2.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-tracing-1.2.0-6 C:\Users\SHYAM\.gradle\caches\8.12\transforms\612ede87eb33560e612b07e6029b84a9\transformed\jetified-tracing-1.2.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-startup-runtime-1.1.1-7 C:\Users\SHYAM\.gradle\caches\8.12\transforms\69a8e04721d348757eb43740a310bbac\transformed\jetified-startup-runtime-1.1.1\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-lifecycle-viewmodel-savedstate-2.7.0-8 C:\Users\SHYAM\.gradle\caches\8.12\transforms\6b8aa58e05a6c04c4488b50b284a33fb\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-lifecycle-livedata-core-ktx-2.7.0-9 C:\Users\SHYAM\.gradle\caches\8.12\transforms\7a3ab7fb13c469cb80381fc294dfe2a1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-core-1.0.0-10 C:\Users\SHYAM\.gradle\caches\8.12\transforms\83b7d1d3a56817756f6444c67a81ada6\transformed\jetified-core-1.0.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-lifecycle-runtime-2.7.0-11 C:\Users\SHYAM\.gradle\caches\8.12\transforms\86c65cf135c9e07f4285a9bd2b9554db\transformed\lifecycle-runtime-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-window-1.2.0-12 C:\Users\SHYAM\.gradle\caches\8.12\transforms\96677921b93ebce0385a9dd23f8c6590\transformed\jetified-window-1.2.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-lifecycle-livedata-2.7.0-13 C:\Users\SHYAM\.gradle\caches\8.12\transforms\ad4bf1422cb5b2082b5186c99ba6c1a5\transformed\lifecycle-livedata-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-annotation-experimental-1.4.1-14 C:\Users\SHYAM\.gradle\caches\8.12\transforms\b167004568cfa292dec740d172786e97\transformed\jetified-annotation-experimental-1.4.1\res
+io.flutter.plugins.urllauncher.url_launcher_android-fragment-1.7.1-15 C:\Users\SHYAM\.gradle\caches\8.12\transforms\b664b18b36923f08d9f12bebba1e93d1\transformed\fragment-1.7.1\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-activity-1.9.0-16 C:\Users\SHYAM\.gradle\caches\8.12\transforms\cb548fcbe937873aa8529936e69a7e0f\transformed\jetified-activity-1.9.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-core-ktx-1.17.0-17 C:\Users\SHYAM\.gradle\caches\8.12\transforms\cbb9b2f36bace529a63000b670260f56\transformed\jetified-core-ktx-1.17.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-profileinstaller-1.3.1-18 C:\Users\SHYAM\.gradle\caches\8.12\transforms\e220d8d7c931c98afae2d9022cb92709\transformed\jetified-profileinstaller-1.3.1\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-core-viewtree-1.0.0-19 C:\Users\SHYAM\.gradle\caches\8.12\transforms\e7e322e1cb0111a2c71a4de54df30a01\transformed\jetified-core-viewtree-1.0.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-jetified-lifecycle-process-2.7.0-20 C:\Users\SHYAM\.gradle\caches\8.12\transforms\e8a4a86a6d532c58dfc0f455b4895a4c\transformed\jetified-lifecycle-process-2.7.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-browser-1.9.0-21 C:\Users\SHYAM\.gradle\caches\8.12\transforms\f229720b4e79bab5333bd7b6ca115c08\transformed\browser-1.9.0\res
+io.flutter.plugins.urllauncher.url_launcher_android-main-22 C:\Users\SHYAM\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.28\android\src\main\res
+io.flutter.plugins.urllauncher.url_launcher_android-release-23 C:\Users\SHYAM\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.28\android\src\release\res
+io.flutter.plugins.urllauncher.url_launcher_android-pngs-24 C:\Users\SHYAM\Desktop\python lab\hostelmanage\build\url_launcher_android\generated\res\pngs\release
+io.flutter.plugins.urllauncher.url_launcher_android-resValues-25 C:\Users\SHYAM\Desktop\python lab\hostelmanage\build\url_launcher_android\generated\res\resValues\release
+io.flutter.plugins.urllauncher.url_launcher_android-mergeReleaseResources-26 C:\Users\SHYAM\Desktop\python lab\hostelmanage\build\url_launcher_android\intermediates\incremental\release\mergeReleaseResources\merged.dir
+io.flutter.plugins.urllauncher.url_launcher_android-mergeReleaseResources-27 C:\Users\SHYAM\Desktop\python lab\hostelmanage\build\url_launcher_android\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+io.flutter.plugins.urllauncher.url_launcher_android-release-28 C:\Users\SHYAM\Desktop\python lab\hostelmanage\build\url_launcher_android\intermediates\merged_res\release\mergeReleaseResources
